@@ -49,8 +49,8 @@ pip package manager
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Nimit746/breast-cancer-detection.git
-cd breast-cancer-detection
+git clone https://github.com/Nimit746/Cancer_detection.git
+cd Cancer_detection
 ```
 
 2. Install required packages:
@@ -58,8 +58,9 @@ cd breast-cancer-detection
 pip install -r requirements.txt
 ```
 
-3. Run the Streamlit app:
+3. Navigate to the server directory and run the Streamlit app:
 ```bash
+cd server
 streamlit run app.py
 ```
 
@@ -79,14 +80,22 @@ An ensemble method that creates multiple decision trees and merges their predict
 ## 📁 Project Structure
 
 ```
-breast-cancer-detection/
+Cancer_detection/
 │
-├── app.py                 # Main Streamlit application
-├── models/                # Trained ML models
-├── data/                  # Dataset files
-├── requirements.txt       # Python dependencies
-├── README.md             # Project documentation
-└── utils/                # Helper functions
+├── server/
+│   └── app.py            # Main Streamlit application
+│
+├── dataset/              # Dataset files
+│
+├── models/               # Trained ML models
+│   ├── logistic_regression.pkl
+│   ├── decision_tree.pkl
+│   └── random_forest.pkl
+│
+├── training/             # Model training scripts
+│
+├── requirements.txt      # Python dependencies
+└── README.md            # Project documentation
 ```
 
 ## 🎯 How It Works
@@ -130,7 +139,7 @@ The app displays performance metrics for each model including:
 
 ## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/Nimit746/breast-cancer-detection/issues).
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/Nimit746/Cancer_detection/issues).
 
 ## 📝 License
 
