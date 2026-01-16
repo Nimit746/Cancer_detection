@@ -23,7 +23,7 @@ rfc = RandomForestClassifier(n_estimators=200, n_jobs=-1, random_state=42, max_d
 data = pd.read_csv(f'{os.getenv("DATA")}/training_data.csv')
 print("Data loaded successfully!!")
 
-x = data.drop(data['diagnosis'])
+x = data.drop('diagnosis', axis=1)
 y = data['diagnosis']
 
 
