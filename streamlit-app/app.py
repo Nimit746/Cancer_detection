@@ -12,6 +12,9 @@ from typing import Dict, Optional
 import pandas as pd
 import plotly.graph_objects as go
 import plotly.express as px
+import os
+from dotenv import load_dotenv
+load_dotenv()
 
 # ============================================================================
 # Configuration
@@ -25,7 +28,7 @@ st.set_page_config(
 )
 
 # Backend API URL
-API_BASE_URL = "http://localhost:8000"
+API_BASE_URL = os.getenv("BACK")
 
 # Feature names and descriptions
 FEATURE_INFO = {
