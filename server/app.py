@@ -36,7 +36,7 @@ app = FastAPI(
 # CORS Configuration - Allow frontend connections
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=os.getenv('FRONT'),
+    allow_origins=['https://cancerdetection7.onrender.com'],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
