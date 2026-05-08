@@ -234,6 +234,7 @@ async def root():
 
 
 @app.get("/health", tags=["Health"])
+@app.head("/")
 async def health_check():
     """Health check endpoint for monitoring."""
     return {
